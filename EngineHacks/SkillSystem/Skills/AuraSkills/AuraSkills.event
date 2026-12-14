@@ -178,5 +178,11 @@ Pathfinder:
 POIN AuraSkillCheck
 WORD PathfinderID
 
+ALIGN 4
+Quareller:
+#incbin "Quareller/Quareller.dmp"
+POIN NewAuraSkillCheck
+WORD QuarellerID
+
 #include "ClassTypeSkills/ClassTypeSkills.event"
 

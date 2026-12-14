@@ -1,3 +1,6 @@
+## SD_Quareller
+Quareller: Adjacent foes deal[N]
+-1 dmg and receive +3 dmg in battle[X]
 
 ## SD_Savior
 Savior: Can rescue[N]
